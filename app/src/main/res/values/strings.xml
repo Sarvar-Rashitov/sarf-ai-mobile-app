@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Sarf AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Asosiy</string>
+    <string name="nav_move">O\'tkazma</string>
+    <string name="nav_pay">Qarzlar</string>
+    <string name="nav_deals">AI Prognoz</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Moliyani aqlli boshqaring</string>
+    <string name="auth_subtitle">Balans, kirim-chiqim, qarzlar va AI kassa prognozini bitta xavfsiz ilovada kuzating.</string>
+    <string name="auth_telegram_label">Telegram ID yoki @username</string>
+    <string name="auth_telegram_hint">Masalan: 123456789 yoki @username</string>
+    <string name="auth_request_otp">Telegram orqali kod olish</string>
+    <string name="auth_otp_label">6 xonali tasdiqlash kodi</string>
+    <string name="auth_otp_hint">Telegram botdan kelgan kodni kiriting</string>
+    <string name="auth_verify_otp">Tasdiqlash va kirish</string>
+    <string name="auth_change_account">Boshqa hisob bilan kirish</string>
+    <string name="auth_resend_otp">Kodni qayta yuborish</string>
+
+    <!-- Home -->
+    <string name="home_balance">Balans</string>
+    <string name="home_unlock_insights">AI tahlilni ochish</string>
+    <string name="home_spending_insights">Xarajatlar tahlili</string>
+    <string name="home_last_month">So\'nggi 30 kun</string>
+    <string name="home_add_money">Kirim qo\'shish</string>
+    <string name="home_send_money">Chiqim yozish</string>
+    <string name="home_saving_forecast">Kassa prognozi</string>
+    <string name="home_pro_badge">Pro obuna</string>
+
+    <!-- Move / Transactions -->
+    <string name="move_title">Mablag\' harakati</string>
+    <string name="move_receive">Kirim</string>
+    <string name="move_send">Chiqim</string>
+    <string name="move_quick_transfer">Yangi yozuv</string>
+    <string name="move_quick_categories">Kategoriyalar</string>
+    <string name="move_quick_analytics">Tahlil</string>
+    <string name="move_quick_all">Barchasi</string>
+    <string name="move_section_transactions">Tranzaksiyalar</string>
+    <string name="move_view_all">Barchasi</string>
+
+    <!-- Pay / Debts -->
+    <string name="pay_title">Qarzlar va to\'lovlar</string>
+    <string name="pay_lent">Berilgan</string>
+    <string name="pay_borrowed">Olingan</string>
+    <string name="pay_overdue">Muddati o\'tgan</string>
+    <string name="pay_upcoming">Yaqinlashayotgan</string>
+    <string name="pay_favorites">Hamkorlar</string>
+    <string name="pay_pending_requests">Faol qarzlar</string>
+    <string name="pay_recent_activity">Yopilgan qarzlar</string>
+
+    <!-- Transfer / Create Transaction -->
+    <string name="transfer_title">Yangi operatsiya</string>
+    <string name="transfer_enter_amount">Summani kiriting</string>
+    <string name="transfer_available_balance">Joriy balans</string>
+    <string name="transfer_from">Turi</string>
+    <string name="transfer_to">Kategoriya</string>
+    <string name="transfer_time">Sana va holat</string>
+    <string name="transfer_instant">Hozirgi vaqt</string>
+    <string name="transfer_review">Saqlash</string>
+    <string name="transfer_success_title">Muvaffaqiyatli saqlandi</string>
+    <string name="transfer_got_it">Tushunarli</string>
+
+    <!-- Common -->
+    <string name="retry">Qayta urinish</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="save">Saqlash</string>
+    <string name="delete">O\'chirish</string>
+    <string name="close">Yopish</string>
+    <string name="sign_out">Chiqish</string>
+    <string name="cd_notifications">Bildirishnomalar</string>
+    <string name="cd_toggle_balance">Balansni yashirish yoki ko\'rsatish</string>
+    <string name="cd_back">Orqaga</string>
+    <string name="cd_profile">Profil</string>
+    <string name="cd_swap">Turlarni almashtirish</string>
+    <string name="cd_search">Qidirish</string>
+    <string name="cd_add">Qo\'shish</string>
+</resources>

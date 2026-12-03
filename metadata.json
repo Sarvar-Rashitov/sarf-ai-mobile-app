@@ -1,0 +1,6 @@
+{
+  "name": "Sarf AI",
+  "description": "Smart business & personal finance manager for Android connected to api.sarf.finance with Telegram OTP auth, transactions, debts, and AI cashflow forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
